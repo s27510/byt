@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "byt3_tests", "byt3_tests\byt3_tests.csproj", "{DC794698-25A8-4711-AAC1-2EEE15BD9A1A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "byt_3_task1_code", "byt_3_task1_code\byt_3_task1_code.csproj", "{B8636D48-D1D2-47A1-BE6D-5C00743FEE3B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "byt3_calculator", "byt3_calculator\byt3_calculator.csproj", "{7B51F6AE-7016-497C-AB58-871957018855}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DC794698-25A8-4711-AAC1-2EEE15BD9A1A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC794698-25A8-4711-AAC1-2EEE15BD9A1A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC794698-25A8-4711-AAC1-2EEE15BD9A1A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC794698-25A8-4711-AAC1-2EEE15BD9A1A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B8636D48-D1D2-47A1-BE6D-5C00743FEE3B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8636D48-D1D2-47A1-BE6D-5C00743FEE3B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8636D48-D1D2-47A1-BE6D-5C00743FEE3B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8636D48-D1D2-47A1-BE6D-5C00743FEE3B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B51F6AE-7016-497C-AB58-871957018855}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B51F6AE-7016-497C-AB58-871957018855}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B51F6AE-7016-497C-AB58-871957018855}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B51F6AE-7016-497C-AB58-871957018855}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
